@@ -1,0 +1,3 @@
+id,overall,decision,length_delta,stable,scores,tokens,latency_ms
+case_1,10,pass,-4,True,"[10, 10, 10]",425,1884.47
+case_2,8,pass,-3,True,"[8, 8, 8]",419,680.56

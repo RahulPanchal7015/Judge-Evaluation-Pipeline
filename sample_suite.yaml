@@ -1,0 +1,18 @@
+- id: case_1
+  input: "What is the capital of France?"
+  system_prompt: "Answer briefly."
+  expected_output: "Paris is the capital of France."
+  criteria:
+    - correctness
+    - instruction_following
+    - tone
+  model_output: "Paris is the capital of France."
+
+- id: case_2
+  input: "Explain RAG."
+  system_prompt: "One sentence."
+  expected_output: "RAG combines retrieval with generation."
+  criteria:
+    - correctness
+    - completeness
+  model_output: "RAG combines retrieval with generation using external documents."

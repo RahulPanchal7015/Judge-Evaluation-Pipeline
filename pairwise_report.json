@@ -1,0 +1,18 @@
+[
+  {
+    "id": "case_1",
+    "winner": "tie",
+    "reason": "Both answers are factually correct, follow instructions, and have a professional tone.",
+    "order_flip_rate": 0.0,
+    "tokens": 448,
+    "latency_ms": 563.29
+  },
+  {
+    "id": "case_2",
+    "winner": "A",
+    "reason": "Answer A is more specific and directly addresses the combination of retrieval and generation in RAG.",
+    "order_flip_rate": 1.0,
+    "tokens": 436,
+    "latency_ms": 451.89
+  }
+]

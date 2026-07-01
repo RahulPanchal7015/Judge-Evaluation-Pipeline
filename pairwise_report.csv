@@ -1,0 +1,3 @@
+id,winner,reason,order_flip_rate,tokens,latency_ms
+case_1,tie,"Both answers are factually correct, follow instructions, and have a professional tone.",0.0,448,563.29
+case_2,A,Answer A is more specific and directly addresses the combination of retrieval and generation in RAG.,1.0,436,451.89

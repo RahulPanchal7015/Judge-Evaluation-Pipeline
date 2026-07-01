@@ -1,0 +1,30 @@
+[
+  {
+    "id": "case_1",
+    "overall": 10,
+    "decision": "pass",
+    "length_delta": -4,
+    "stable": true,
+    "scores": [
+      10,
+      10,
+      10
+    ],
+    "tokens": 425,
+    "latency_ms": 1884.47
+  },
+  {
+    "id": "case_2",
+    "overall": 8,
+    "decision": "pass",
+    "length_delta": -3,
+    "stable": true,
+    "scores": [
+      8,
+      8,
+      8
+    ],
+    "tokens": 419,
+    "latency_ms": 680.56
+  }
+]
